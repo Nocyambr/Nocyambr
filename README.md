@@ -10,13 +10,13 @@ Estou em busca de uma oportunidade de **estágio** ou **desenvolvedor júnior** 
 
 ## Projetos em destaque (SENAI — Web e Mobile)
 
-| Projeto | O que é | Stack principal | Acesso |
-| --- | --- | --- | --- |
-| **SESI Aventura Educativa** | Sistema do SENAI para organizar viagens escolares do SESI Cerquilho, com perfis Professor/Aluno, fotos e GPS | React 19, Cloudflare Workers, Durable Objects, Laravel 12 (PHP) | [Código](https://github.com/Nocyambr/ProjetoViagemSAE) · [No ar](https://projeto-viagem-sae.mayconarea42.workers.dev) |
-| **P.R.I.M.O.S — Cardápio e Checkout** | Vitrine web responsiva com carrossel Swiper, busca em tempo real e checkout com cálculo automático | React 19, Vite, Swiper, CSS | [Código](https://github.com/Nocyambr/Maycon) · [No ar](https://nocyambr.github.io/Maycon/) |
-| **Vortex — Catálogo de Jogos** | Dashboard e catálogo em React com filtro por categoria, favoritos persistidos no localStorage e modal | React 19, Vite, Lucide, Toastify | [Código](https://github.com/Nocyambr/Vortex) · [No ar](https://nocyambr.github.io/Vortex/) |
-| **Swim Tracker** | App mobile para acompanhar equipamentos, agenda de aulas e evolução na natação, com autenticação e 4 abas | React Native, Expo, React Navigation | [Código](https://github.com/Nocyambr/AndroidSetembro2026) · [Versão Web](https://nocyambr.github.io/AndroidSetembro2026/) |
-| **Guia React Native** | Primeiro app mobile em React Native e Expo com navegação Stack, validação de login e checklist com progresso | React Native, Expo, React Navigation | [Código](https://github.com/Nocyambr/Android) · [Versão Web](https://nocyambr.github.io/Android/) |
+| Projeto | O que é | Stack principal | Online | Repositório |
+| --- | --- | --- | --- | --- |
+| **SESI Aventura Educativa** | Sistema do SENAI para organizar viagens escolares do SESI Cerquilho, com perfis Professor/Aluno, fotos e GPS | React 19, Cloudflare Workers, Durable Objects, Laravel 12 (PHP) | [Acessar](https://projeto-viagem-sae.mayconarea42.workers.dev) | [GitHub](https://github.com/Nocyambr/ProjetoViagemSAE) |
+| **P.R.I.M.O.S — Cardápio e Checkout** | Vitrine web responsiva com carrossel Swiper, busca em tempo real e checkout com cálculo automático | React 19, Vite, Swiper, CSS | [Acessar](https://nocyambr.github.io/Maycon/) | [GitHub](https://github.com/Nocyambr/Maycon) |
+| **Vortex — Catálogo de Jogos** | Dashboard e catálogo em React com filtro por categoria, favoritos persistidos no localStorage e modal | React 19, Vite, Lucide, Toastify | [Acessar](https://nocyambr.github.io/Vortex/) | [GitHub](https://github.com/Nocyambr/Vortex) |
+| **Swim Tracker** | App mobile para acompanhar equipamentos, agenda de aulas e evolução na natação, com autenticação e 4 abas | React Native, Expo, React Navigation | [Testar](https://nocyambr.github.io/AndroidSetembro2026/) | [GitHub](https://github.com/Nocyambr/AndroidSetembro2026) |
+| **Guia React Native** | Primeiro app mobile em React Native e Expo com navegação Stack, validação de login e checklist com progresso | React Native, Expo, React Navigation | [Testar](https://nocyambr.github.io/Android/) | [GitHub](https://github.com/Nocyambr/Android) |
 
 ### Projetos adicionais em produção (Cloud, Tempo Real e Jogos)
 
