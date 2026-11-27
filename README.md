@@ -4,7 +4,7 @@ Técnico em Desenvolvimento de Sistemas pelo **SENAI** e ingressante em **Engenh
 
 Estou em busca de uma oportunidade de **estágio** ou **desenvolvedor júnior** (remoto ou presencial em São Carlos a partir de 2027).
 
-**Portfólio completo (17 projetos, 16 publicados no ar):** https://nocyambr.github.io/
+**Portfólio completo (todos os 17 projetos publicados no ar):** https://nocyambr.github.io/
 
 ---
 
